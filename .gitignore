@@ -1,0 +1,12 @@
+frontend/node_modules/
+venv/
+__pycache__/
+*.pyc
+*.db
+
+dataset/
+logs/
+attendance/
+
+.env
+.vscode/
